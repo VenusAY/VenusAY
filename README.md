@@ -14,5 +14,5 @@ Open to Backend Software Engineer and Data Engineer roles in Hong Kong.
 
 ## Contact
 
-- LinkedIn: [Venus Au-Yeung](www.linkedin.com/in/venus-au-yeung)
+- LinkedIn: [Venus Au-Yeung](https://www.linkedin.com/in/venus-au-yeung/)
 - Email: fungyin.auyeung.venus@gmail.com
