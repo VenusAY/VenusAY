@@ -1,30 +1,18 @@
-<!--
-**VenusAY/VenusAY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Venus Au-Yeung
 
-Here are some ideas to get you started:
+Software engineer in Hong Kong, focused on data and backend. I work with PostgreSQL and TimescaleDB modelling, SQL-facing APIs, and multi-tenant schema design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# Hi, I'm Venus Au-Yeung 👋
-I'm a Data Science student at City University of Hong Kong, passionate about machine learning, data engineering, and AI-driven solutions. Currently learning advanced data mining techniques and building scalable data pipelines.
-## 👯 I'm looking to collaborate on
-- Open-source data science projects
-- AI-driven applications for real-world problem-solving
+Software Engineer at RANGER Construction Intelligence Limited (Jan 2026–present). BSc in Data Science, City University of Hong Kong (2025). Previously a data engineering intern at Sigtica.
 
-## 🔧 Tech Stack
-- Languages: Python, C++, R
-- Tools: Excel, PowerPoint, Tableau, Docker
+Open to Backend Software Engineer and Data Engineer roles in Hong Kong.
 
-## 📈 GitHub Stats
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true)
+## Stack
 
-## 📫 Connect with Me
-- LinkedIn: [www.linkedin.com/in/fung-yin-au-yeung-5b2372373]
+- Languages: Python, SQL, JavaScript / Node.js
+- Databases: PostgreSQL, TimescaleDB (hypertables, JSONB)
+- Tools: Git / GitHub
+
+## Contact
+
+- LinkedIn: [Fung Yin Au-Yeung](https://www.linkedin.com/in/fung-yin-au-yeung-5b2372373)
 - Email: fungyin.auyeung.venus@gmail.com
